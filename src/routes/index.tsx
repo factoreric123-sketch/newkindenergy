@@ -18,6 +18,17 @@ export const Route = createFileRoute("/")({
         property: "og:description",
         content: "Explore renewable electricity supply with RenewKind Energy Company.",
       },
+      { property: "og:url", content: "https://newkindenergy.lovable.app/" },
+      { property: "og:image", content: "https://newkindenergy.lovable.app/renewable-farms.jpg" },
+      { property: "og:image:type", content: "image/jpeg" },
+      { property: "og:image:width", content: "1672" },
+      { property: "og:image:height", content: "941" },
+      {
+        property: "og:image:alt",
+        content: "Solar panels and wind turbines on green hills beside a lake at sunrise",
+      },
+      { name: "twitter:card", content: "summary_large_image" },
+      { name: "twitter:image", content: "https://newkindenergy.lovable.app/renewable-farms.jpg" },
     ],
     links: [
       { rel: "icon", href: "/renewkind-logo.png", type: "image/png" },
