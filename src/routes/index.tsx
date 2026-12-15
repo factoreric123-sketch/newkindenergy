@@ -169,7 +169,7 @@ function Index() {
             <div className="hero-copy reveal">
               <p className="eyebrow">
                 <span className="eyebrow-dot"></span> Renewable energy choice · Homeowners &amp;
-                Renters · LAUNCHING SOON
+                Renters · LAUNCHING SOON · Synced from GitHub ✓
               </p>
               <h1>
                 A cleaner energy future starts with <em>your choice</em>
