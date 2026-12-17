@@ -66,9 +66,10 @@ async function handleContact(request: Request) {
     return json({ error: "Please enter a valid phone number or leave it blank." }, 400);
   }
 
-  const apiKey = process.env["RESEND_API_KEY"];
+  // The key saved as the Resend_api_renew secret; the connector-managed RESEND_API_KEY is a fallback.
+  const apiKey = process.env["Resend_api_renew"] || process.env["RESEND_API_KEY"];
   if (!apiKey) {
-    console.error("RESEND_API_KEY is not set");
+    console.error("No Resend API key secret is set");
     return json({ error: "Email delivery is not configured yet. Please try again later." }, 503);
   }
 
@@ -106,14 +107,19 @@ async function handleContact(request: Request) {
     return json({ error: "Email service could not be reached. Please try again later." }, 502);
   }
 
+  const result = await resendResponse.json().catch(() => ({}));
+
   if (!resendResponse.ok) {
     // Keep provider details out of the public response; they go to the server logs.
-    console.error("Resend API returned", resendResponse.status, await resendResponse.text());
+    console.error("Resend API returned", resendResponse.status, JSON.stringify(result));
     return json(
       { error: "We could not send your message right now. Please try again later." },
       502,
     );
   }
+
+  const emailId = typeof (result as { id?: unknown }).id === "string" ? (result as { id: string }).id : "";
+  console.log("Resend accepted the inquiry", emailId);
 
   return json({ ok: true });
 }
