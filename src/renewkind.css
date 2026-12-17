@@ -310,3 +310,9 @@ h1 em{font-weight:400}
   font-family:"DM Sans","Helvetica Neue",Arial,sans-serif;font-weight:700;font-size:2.54cqw}
 .label .dot{width:1.98cqw;height:1.98cqw;border-radius:50%;background:#76a75d;margin-right:2.64cqw;flex:none}
 .label .text{white-space:nowrap}
+
+/* Hero label: plain, readable text in the brand green (no dot, no spaced capitals) */
+.hero .eyebrow{font-size:16px;font-weight:600;letter-spacing:0;text-transform:none;white-space:normal;color:var(--green);margin-bottom:20px}
+.hero .eyebrow{display:block}
+.hero .eyebrow span{white-space:nowrap}
+@media(max-width:560px){.hero .eyebrow{font-size:15px;line-height:1.5}}

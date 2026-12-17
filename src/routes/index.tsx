@@ -179,8 +179,8 @@ function Index() {
           <div className="container hero-grid">
             <div className="hero-copy reveal">
               <p className="eyebrow">
-                <span className="eyebrow-dot"></span> Renewable energy choice · Homeowners &amp;
-                Renters · LAUNCHING SOON
+                <span>Renewable energy choice</span> · <span>Homeowners &amp; renters</span> ·{" "}
+                <span>Launching soon</span>
               </p>
               <h1>
                 A cleaner energy future starts with <em>your choice</em>
