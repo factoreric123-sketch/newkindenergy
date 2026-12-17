@@ -44,7 +44,7 @@ export const Route = createFileRoute("/")({
   component: Index,
 });
 
-// Same-origin endpoint: the renewkind-website Worker serves both the site and /api/contact.
+// Same-origin endpoint served by src/routes/api/contact.ts (sends through Resend).
 const CONTACT_ENDPOINT = "/api/contact";
 
 function scrollToTop(event: MouseEvent) {
