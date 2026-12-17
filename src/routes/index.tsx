@@ -372,7 +372,7 @@ function Index() {
         </section>
 
         <section className="launch" id="go-green-at-launch">
-          <div className="container launch-grid">
+          <div className="container launch-inner">
             <h2>Go green at launch</h2>
             <ol className="launch-steps">
               <li>

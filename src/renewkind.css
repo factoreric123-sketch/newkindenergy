@@ -216,13 +216,17 @@ h3 { font-size: 19px; line-height: 1.35; letter-spacing: -0.01em; margin-bottom:
 .statement blockquote p,
 .statement-text { font-family: var(--display); font-size: 24px; line-height: 1.35; font-weight: 600; letter-spacing: -0.015em; color: var(--ink); margin: 0; }
 
-/* Go green at launch */
-.launch { padding: 104px 0 64px; }
-.launch-grid { display: grid; grid-template-columns: 4fr 7fr; gap: 72px; align-items: start; }
-.launch-steps { list-style: none; counter-reset: step; padding: 0; margin: 0; }
-.launch-steps li { counter-increment: step; display: grid; grid-template-columns: 56px 1fr; align-items: baseline; padding: 18px 0; border-top: 1px solid var(--line); font-size: 19px; line-height: 1.45; color: var(--ink); max-width: 620px; }
-.launch-steps li:last-child { border-bottom: 1px solid var(--line); }
-.launch-steps li::before { content: counter(step); font-family: var(--display); font-weight: 700; font-size: 28px; color: var(--green); }
+/* Go green at launch: centred steps, separated by light green lines that fade out at both ends */
+.launch { padding: 104px 0 72px; }
+.launch-inner { text-align: center; }
+.launch h2 { margin-bottom: 28px; }
+.launch-steps { list-style: none; padding: 0; margin: 0 auto; max-width: 660px; }
+.launch-steps li { position: relative; padding: 28px 0; font-size: 20px; line-height: 1.45; color: var(--ink); text-wrap: balance; }
+.launch-steps li + li::before {
+  content: ""; position: absolute; top: 0; left: 50%; transform: translateX(-50%);
+  width: min(440px, 80%); height: 2px; border-radius: 2px;
+  background: linear-gradient(90deg, rgba(95, 166, 70, 0) 0%, rgba(95, 166, 70, 0.7) 50%, rgba(95, 166, 70, 0) 100%);
+}
 .launch-steps a { color: var(--green); font-weight: 600; text-underline-offset: 3px; }
 
 /* Contact */
@@ -282,7 +286,7 @@ h3 { font-size: 19px; line-height: 1.35; letter-spacing: -0.01em; margin-bottom:
   .primary-nav a:not(.btn):hover { text-decoration: none; color: var(--green); }
   .primary-nav .btn-nav { margin-top: 20px; min-height: 48px; }
   .hero-grid { gap: 48px; }
-  .clean-energy-grid, .launch-grid, .contact-grid { gap: 48px; }
+  .clean-energy-grid, .contact-grid { gap: 48px; }
   .about-grid { gap: 56px; }
 }
 
@@ -293,7 +297,7 @@ h3 { font-size: 19px; line-height: 1.35; letter-spacing: -0.01em; margin-bottom:
   .hero-copy { width: min(1180px, calc(100% - 64px)); margin-inline: auto; }
   .hero-lede { max-width: 560px; }
   .hero-photo img { height: clamp(280px, 56vw, 460px); border-radius: 0; }
-  .clean-energy-grid, .partner-grid, .supply-grid, .about-grid, .launch-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
+  .clean-energy-grid, .partner-grid, .supply-grid, .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
   .clean-energy h2 { max-width: none; }
   .clean-energy-grid { gap: 8px; }
   .benefits li { display: grid; grid-template-columns: 30px 1fr; }
@@ -343,9 +347,9 @@ h3 { font-size: 19px; line-height: 1.35; letter-spacing: -0.01em; margin-bottom:
   .approach-row h3 { font-size: 18px; }
   .about { padding: 64px 0; }
   .statement blockquote p, .statement-text { font-size: 21px; }
-  .launch { padding: 64px 0 40px; }
-  .launch-steps li { grid-template-columns: 40px 1fr; font-size: 17px; padding: 16px 0; }
-  .launch-steps li::before { font-size: 22px; }
+  .launch { padding: 64px 0 48px; }
+  .launch h2 { margin-bottom: 16px; }
+  .launch-steps li { font-size: 17px; padding: 22px 0; }
   .contact { padding: 24px 0 72px; }
   .contact-grid { padding-top: 40px; gap: 24px; }
   .lead-form { padding: 24px 18px 22px; margin-inline: -4px; }
