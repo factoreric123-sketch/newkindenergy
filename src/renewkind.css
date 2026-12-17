@@ -140,8 +140,7 @@
 .mission-box{background:#e6f0f3}
 .mission-icon{background:#b9e2f1;color:#1e514a}
 .mission-label{font-size:11px}
-.process-section .section-heading{position:relative;margin-bottom:6px;padding-bottom:30px}
-.process-section .section-heading::after{content:"";position:absolute;bottom:0;left:50%;transform:translateX(-50%);width:min(520px,86%);height:6px;border-radius:6px;background:linear-gradient(90deg,rgba(0,0,0,0) 0%,rgba(0,0,0,.85) 50%,rgba(0,0,0,0) 100%)}
+.process-section .section-heading{margin-bottom:38px}
 .process-section .section-heading h2{font-size:clamp(42px,5.2vw,66px);margin-bottom:0;color:#2b5c21}
 .process-step h3{max-width:280px;font-size:17px;line-height:1.5}
 .zip-start-section{background:#285345;color:#fff;padding:76px 0}
