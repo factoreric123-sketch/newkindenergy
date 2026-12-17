@@ -12,7 +12,7 @@ export const Route = createFileRoute("/")({
         content:
           "RenewKind helps residential customers in New York and New Jersey explore renewable electricity supply options and make a more informed energy choice.",
       },
-      { name: "theme-color", content: "#f4f3eb" },
+      { name: "theme-color", content: "#ffffff" },
       { property: "og:title", content: "RenewKind Energy | Renewable Energy Solutions" },
       {
         property: "og:description",
@@ -36,7 +36,7 @@ export const Route = createFileRoute("/")({
       { rel: "preconnect", href: "https://fonts.gstatic.com", crossOrigin: "anonymous" },
       {
         rel: "stylesheet",
-        href: "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Inter:ital,wght@0,400;0,500;0,600;1,400&family=Manrope:wght@400;500;600;700;800&display=swap",
+        href: "https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@500;600;700&display=swap",
       },
       { rel: "stylesheet", href: siteCss },
     ],
@@ -161,138 +161,71 @@ function Index() {
               if ((event.target as HTMLElement).closest("a")) setMenuOpen(false);
             }}
           >
-            <a href="#clean-energy">From fossil fuels to clean energy</a>
-            <a href="#partner">Partner with us</a>
+            <a href="#clean-energy">Clean energy</a>
             <a href="#renewable-supply">Renewable supply</a>
             <a href="#community-solar">Community solar</a>
-            <a href="#our-approach">Our approach</a>
-            <a className="nav-cta" href="#go-green-at-launch">
-              Go green at launch <span aria-hidden="true">↗</span>
+            <a href="#about">About</a>
+            <a href="#partner">Partner with us</a>
+            <a className="btn btn-primary btn-sm" href="#go-green-at-launch">
+              Go green at launch
             </a>
           </nav>
         </div>
       </header>
 
       <main id="main">
-        <section className="hero section-pad">
-          <div className="hero-orb orb-one" aria-hidden="true"></div>
-          <div className="container hero-grid">
-            <div className="hero-copy reveal">
-              <p className="eyebrow">
-                <span className="eyebrow-dot"></span> Renewable energy choice · Homeowners &amp;
-                Renters · LAUNCHING SOON
-              </p>
-              <h1>
-                A cleaner energy future starts with <em>your choice</em>
-              </h1>
-              <p className="hero-lede">
-                Your electricity source can reflect what matters to you. RenewKind Energy helps
-                consumers explore renewable energy solutions for their electricity with a process
-                designed to feel clear, convenient, and personal.
-              </p>
-              <div className="hero-actions">
-                <a className="text-link" href="#about">
-                  Get to know RenewKind Energy <span aria-hidden="true">↓</span>
-                </a>
-              </div>
-              <div className="hero-actions">
-                <a className="text-link" href="#partner">
-                  Become a RenewKind partner <span aria-hidden="true">↓</span>
-                </a>
-              </div>
-              <div className="hero-actions">
-                <a className="text-link" href="#go-green-at-launch">
-                  Go green at launch<span aria-hidden="true">↓</span>
-                </a>
-              </div>
+        {/* Hero: centered headline, pill, glowing call to action, wide photo */}
+        <section className="hero">
+          <div className="container hero-inner">
+            <p className="pill reveal">Launching soon · New York &amp; New Jersey</p>
+            <h1 className="reveal">
+              A cleaner energy future starts with <span className="accent">your choice.</span>
+            </h1>
+            <p className="hero-sub reveal">
+              Your electricity source can reflect what matters to you. RenewKind Energy helps
+              consumers explore renewable energy solutions for their electricity with a process
+              designed to feel clear, convenient, and personal.
+            </p>
+            <div className="hero-actions reveal">
+              <a className="btn btn-primary" href="#go-green-at-launch">
+                Go green at launch
+              </a>
+              <a className="btn btn-ghost" href="#partner">
+                Become a RenewKind partner
+              </a>
             </div>
-            {/* RenewKind hero illustration: arch, sun glow, arches, hills, fixed tree, label */}
-            <div className="scene reveal">
-              <div className="scene-art">
-                <div className="glow glow-2"></div>
-                <div className="glow glow-1"></div>
-                <div className="sun"></div>
+          </div>
+          <div className="container hero-media reveal">
+            <img
+              src="/renewable-farms.jpg"
+              alt="Solar panels in the foreground and wind turbines across green hills at sunrise"
+              width={1672}
+              height={941}
+            />
+          </div>
+        </section>
 
-                <svg className="arcs" viewBox="0 0 1061 983" aria-hidden="true">
-                  <circle
-                    cx="530"
-                    cy="808"
-                    r="656"
-                    fill="none"
-                    stroke="#788861"
-                    strokeOpacity=".4"
-                    strokeWidth="2"
-                  />
-                  <circle
-                    cx="530"
-                    cy="808"
-                    r="508"
-                    fill="none"
-                    stroke="#788861"
-                    strokeOpacity=".4"
-                    strokeWidth="2"
-                  />
-                </svg>
-
-                <svg
-                  className="landscape"
-                  viewBox="0 0 600 500"
-                  role="img"
-                  aria-label="Layered green hills, a winding path, and a young tree"
-                >
-                  <path
-                    className="hill hill-back"
-                    d="M0 260C82 209 132 222 211 255s139-62 225-30 111 16 164-15v290H0Z"
-                  />
-                  <path
-                    className="hill hill-mid"
-                    d="M0 319c95-47 165-10 231 12s117-72 199-53 108 33 169 4v233H0Z"
-                  />
-                  <path
-                    className="hill hill-front"
-                    d="M0 374c95-33 157-7 238 19s124-36 190-30 111 27 171 4v148H0Z"
-                  />
-                  <path
-                    className="path"
-                    d="M255 500c18-62 55-83 61-125 6-42-36-58-19-96 8-18 28-28 48-42-42 13-78 40-84 73-7 39 34 61 16 94-15 27-54 50-65 96Z"
-                  />
-                  <g className="tree" transform="translate(388 186)">
-                    <path d="M0 70 6 153h13L16 70Z" />
-                    <path d="M8-6C-12 14-20 36-12 54-6 66 4 72 8 72s14-6 20-18C36 36 28 14 8-6Z" />
-                    <path d="M8 28C-4 34-10 46-4 58 0 66 8 70 8 70s8-4 12-12C26 46 20 34 8 28Z" />
-                  </g>
-                  <g className="tiny-leaf" transform="translate(100 335)">
-                    <path d="M0 18C1 4 12-4 25 0 24 13 13 22 0 18Z" />
-                    <path d="M4 17 19 4" />
-                  </g>
-                  <g className="tiny-leaf leaf-two" transform="translate(476 322)">
-                    <path d="M0 18C1 4 12-4 25 0 24 13 13 22 0 18Z" />
-                    <path d="M4 17 19 4" />
-                  </g>
-                </svg>
-
-                <div className="label">
-                  <span className="dot"></span>
-                  <span className="text">A more thoughtful energy choice</span>
-                </div>
-              </div>
+        <section className="pillars" aria-label="How RenewKind works">
+          <div className="container pillars-inner">
+            <div className="pillar">
+              <Icon name="search" />
+              <span>Explore your options</span>
+            </div>
+            <div className="pillar">
+              <Icon name="heart" />
+              <span>Choose what matters</span>
+            </div>
+            <div className="pillar">
+              <Icon name="leaf" />
+              <span>Make an impact</span>
             </div>
           </div>
         </section>
 
-        <section className="intro-strip">
-          <div className="container intro-inner">
-            <p>Explore your options</p>
-            <span aria-hidden="true">✳</span>
-            <p>Choose what matters</p>
-            <span aria-hidden="true">✳</span>
-            <p>Make an impact</p>
-          </div>
-        </section>
-
-        <section className="section-pad clean-energy-section" id="clean-energy">
-          <div className="container clean-energy-grid">
-            <div className="clean-energy-copy reveal">
+        {/* Explainer: centered heading, lead paragraph, three illustrated columns */}
+        <section className="section" id="clean-energy">
+          <div className="container">
+            <div className="section-head reveal">
               <h2>From fossil fuels to clean energy</h2>
               <p>
                 Burning fossil fuels, such as natural gas, oil, and coal, to generate electricity
@@ -301,126 +234,176 @@ function Index() {
                 increase the risks of extreme heat, heavier rainfall and flooding, drought, rising
                 sea levels, and growing pressure on our food and water systems.
               </p>
-              <p>
-                The good news is that there is a solution. An electric grid powered by 100%
-                renewable resources is within reach. These resources include sunlight, wind, and
-                moving water. We can use them to generate electricity without the direct combustion
-                emissions of burning fossil fuels. And unlike fossil fuels, these clean resources
-                naturally replenish, so we won’t run out of them.
-              </p>
+              <p className="section-head-strong">The good news is that there is a solution.</p>
             </div>
-            <div className="renewable-photo-pair reveal" aria-label="Wind and solar farms">
-              <figure className="renewable-photo renewable-photo-wide">
-                <img
-                  src="/renewable-farms.jpg"
-                  alt="Solar panels in the foreground and wind turbines across green hills at sunrise"
-                />
-              </figure>
+            <div className="explainer-grid">
+              <article className="explainer reveal">
+                <div className="explainer-art">
+                  <Icon name="sun" />
+                  <Icon name="wind" />
+                  <Icon name="water" />
+                </div>
+                <h3>Sunlight, wind, and moving water</h3>
+                <p>
+                  These renewable resources can generate electricity without the direct combustion
+                  emissions of burning fossil fuels.
+                </p>
+              </article>
+              <article className="explainer reveal">
+                <div className="explainer-art">
+                  <Icon name="refresh" />
+                </div>
+                <h3>They naturally replenish</h3>
+                <p>
+                  Unlike fossil fuels, these clean resources renew themselves, so we won’t run out
+                  of them.
+                </p>
+              </article>
+              <article className="explainer reveal">
+                <div className="explainer-art">
+                  <Icon name="grid" />
+                </div>
+                <h3>A 100% renewable grid is within reach</h3>
+                <p>
+                  An electric grid powered by 100% renewable resources is a real, achievable goal,
+                  and every choice moves us closer.
+                </p>
+              </article>
             </div>
           </div>
         </section>
 
-        <section className="section-pad partner-section" id="partner">
-          <div className="container partner-inner reveal">
-            <h2>Partner with us</h2>
-            <p className="partner-tagline">Your energy. Our reach.</p>
-            <p>Our goal is to bring renewable energy solutions to as many consumers as possible.</p>
-            <ul className="partner-chips" aria-label="Partner types we are looking for">
-              <li>Licensed energy suppliers</li>
-              <li>Community solar subscriber managers</li>
-            </ul>
-            <p>
-              Looking to add thousands more customers and move the grid toward a cleaner, more
-              sustainable future?
-            </p>
-            <a className="partner-cta" href="#contact">
-              Contact us
-            </a>
-            <p className="partner-note">Our team will be in touch shortly.</p>
+        {/* Audience split: photo on one side, list with icons on the other */}
+        <section className="section section-tight">
+          <div className="container split">
+            <figure className="split-photo reveal">
+              <img
+                src="/wind-farm.jpg"
+                alt="Wind turbines on green hills under a clear sky"
+                loading="lazy"
+                width={712}
+                height={560}
+              />
+            </figure>
+            <div className="split-copy reveal">
+              <h2>Renewable energy is for everyone.</h2>
+              <ul className="audience-list">
+                <li>
+                  <Icon name="home" />
+                  <div>
+                    <h3>Homeowners</h3>
+                    <p>
+                      Explore renewable options for your home’s electricity and decide what fits
+                      your priorities.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <Icon name="building" />
+                  <div>
+                    <h3>Renters</h3>
+                    <p>
+                      You don’t need your own roof. Renters can choose renewable energy for their
+                      electricity too.
+                    </p>
+                  </div>
+                </li>
+                <li>
+                  <Icon name="pin" />
+                  <div>
+                    <h3>New York &amp; New Jersey</h3>
+                    <p>We’re launching for residential customers across New York and New Jersey.</p>
+                  </div>
+                </li>
+              </ul>
+            </div>
           </div>
         </section>
 
-        <section className="section-pad supply-section" id="renewable-supply">
-          <div className="container split-grid">
-            <div className="supply-copy clean-energy-copy reveal">
-              <h2>Renewable energy supply</h2>
-              <p>You have a say. RenewKind helps you choose a plan backed by 100% renewables.</p>
-              <p className="impact-callout">
-                Just one household going 100% green can avoid more than 3,500 lbs of CO
-                <sub style={{ fontSize: ".6em", lineHeight: 0 }}>2</sub> per year!
-              </p>
-              <p className="impact-footnote">*Based on the average NY, NJ apartment</p>
+        {/* Two offerings on a soft curved band */}
+        <section className="section band band-curve">
+          <div className="container">
+            <div className="section-head reveal">
+              <h2>Two simple ways to go green</h2>
+              <p>Pick the path that fits your home. We’ll help you understand both.</p>
             </div>
-            <div className="supply-photos reveal">
-              <figure className="renewable-photo">
-                <img
-                  src="/wind-farm.jpg"
-                  alt="Wind turbines on green hills under a clear sky"
-                  loading="lazy"
-                />
-              </figure>
-              <figure className="renewable-photo">
+            <div className="offer-grid">
+              <article className="offer-card reveal" id="renewable-supply">
                 <img
                   src="/solar-farm.jpg"
                   alt="Rows of solar panels in a green field"
                   loading="lazy"
+                  width={760}
+                  height={461}
                 />
-              </figure>
+                <div className="offer-body">
+                  <p className="pill pill-sm">Renewable energy supply</p>
+                  <h3>You have a say.</h3>
+                  <p>RenewKind helps you choose a plan backed by 100% renewables.</p>
+                  <div className="stat">
+                    <strong>
+                      3,500+ lbs of CO<sub>2</sub>
+                    </strong>
+                    <span>
+                      Just one household going 100% green can avoid more than 3,500 lbs of CO
+                      <sub>2</sub> per year!*
+                    </span>
+                  </div>
+                  <p className="fineprint">*Based on the average NY, NJ apartment</p>
+                </div>
+              </article>
+              <article className="offer-card reveal" id="community-solar">
+                <img
+                  src="/community-solar.png"
+                  alt="A community solar farm with rows of panels in a green landscape"
+                  loading="lazy"
+                  width={1238}
+                  height={820}
+                />
+                <div className="offer-body">
+                  <p className="pill pill-sm">Community solar</p>
+                  <h3>Go green without rooftop panels.</h3>
+                  <p>
+                    Joining a community solar project lets solar energy power your home without any
+                    hassle or expense.
+                  </p>
+                  <ul className="check-list">
+                    <li>
+                      <Icon name="check" />
+                      Reduce your carbon footprint.
+                    </li>
+                    <li>
+                      <Icon name="check" />
+                      Support the future development of solar energy, reducing fossil fuel emissions
+                      and lowering dependence on the fossil fuel industry.
+                    </li>
+                    <li>
+                      <Icon name="check" />
+                      Lower your electricity costs. Under a community solar subscription, you see
+                      savings on your electric bill in return for supporting a solar farm in your
+                      area.
+                    </li>
+                  </ul>
+                </div>
+              </article>
             </div>
           </div>
         </section>
 
-        <section className="section-pad community-section" id="community-solar">
-          <div className="container split-grid">
-            <figure className="renewable-photo community-photo reveal">
-              <img
-                src="/community-solar.png"
-                alt="A community solar farm with rows of panels in a green landscape"
-                loading="lazy"
-              />
-            </figure>
-            <div className="community-copy clean-energy-copy reveal">
-              <h2>Community solar</h2>
-              <p>Want to go green without investing in rooftop solar panels?</p>
-              <p>Community solar makes that easy.</p>
-              <p>
-                Joining a community solar project lets solar energy power your home without any
-                hassle or expense.
-              </p>
-              <ol className="benefit-list">
-                <li>Reduce your carbon footprint.</li>
-                <li>
-                  Support the future development of solar energy, reducing fossil fuel emissions and
-                  lowering dependence on the fossil fuel industry.
-                </li>
-                <li>
-                  Lower your electricity costs—that’s right! Under a community solar subscription,
-                  you see savings on your electric bill in return for supporting a solar farm in
-                  your area.
-                </li>
-              </ol>
-            </div>
-          </div>
-        </section>
-
-        <section className="section-pad why-section" id="our-approach">
+        <section className="section" id="our-approach">
           <div className="container">
-            <div className="section-heading reveal">
-              <h2>
-                Your power
-                <br />
-                Your priorities
-              </h2>
+            <div className="section-head reveal">
+              <h2>Your power. Your priorities.</h2>
             </div>
             <div className="value-grid">
-              <ValueCard title="A choice that reflects you">
+              <ValueCard icon="compass" title="A choice that reflects you">
                 Explore renewable energy options and decide what fits your home and your priorities.
               </ValueCard>
-              <ValueCard title="Clear, human guidance">
+              <ValueCard icon="chat" title="Clear, human guidance">
                 Energy choices can feel complicated. We make the options easier to understand, with
                 clear information and straightforward guidance.
               </ValueCard>
-              <ValueCard title="A forward-thinking plan">
+              <ValueCard icon="arrow" title="A forward-thinking plan">
                 Choosing and subscribing to renewable energy options supports demand for clean
                 energy, while reducing the demand for fossil fuels.
               </ValueCard>
@@ -428,19 +411,70 @@ function Index() {
           </div>
         </section>
 
-        <section className="section-pad about-section" id="about">
-          <div className="container about-grid">
-            <div className="about-art reveal">
-              <div className="about-circle circle-one"></div>
-              <div className="about-circle circle-two"></div>
-              <div className="about-quote">
-                <span>OUR BELIEF</span>
-                <p>Everyone deserves a clear path to making a thoughtful energy choice.</p>
-              </div>
+        {/* Steps: stacked white cards on a soft band, ending in a call to action card */}
+        <section className="section band band-curve" id="go-green-at-launch">
+          <div className="container">
+            <div className="section-head section-head-left reveal">
+              <h2>We make it easy to go green at launch.</h2>
+              <p>
+                Clean energy has never been this approachable. Getting started takes a few simple
+                steps.
+              </p>
             </div>
-            <div className="about-copy reveal">
-              <p className="eyebrow">Who we are</p>
-              <h2>Bringing renewable energy solutions directly to you</h2>
+            <ol className="steps">
+              <li className="step reveal">
+                <div className="step-copy">
+                  <span className="step-label">Step 1</span>
+                  <h3>Start with a conversation.</h3>
+                  <p>Tell us a little about your home and what matters to you.</p>
+                </div>
+                <div className="step-art" aria-hidden="true">
+                  <Icon name="chat" />
+                </div>
+              </li>
+              <li className="step step-flip reveal">
+                <div className="step-copy">
+                  <span className="step-label">Step 2</span>
+                  <h3>Fill out the contact form.</h3>
+                  <p>
+                    Use the <a href="#contact">contact form</a> below. It only takes a minute.
+                  </p>
+                </div>
+                <div className="step-art" aria-hidden="true">
+                  <Icon name="form" />
+                </div>
+              </li>
+              <li className="step reveal">
+                <div className="step-copy">
+                  <span className="step-label">Step 3</span>
+                  <h3>Hear from our team.</h3>
+                  <p>
+                    Let us know your name, utility, and the best way to reach you, and our team will
+                    be in touch with the next steps.
+                  </p>
+                </div>
+                <div className="step-art" aria-hidden="true">
+                  <Icon name="leaf" />
+                </div>
+              </li>
+            </ol>
+            <div className="cta-card reveal">
+              <div>
+                <h3>Ready to get started?</h3>
+                <p>Reach out today and be first in line when we launch.</p>
+              </div>
+              <a className="btn btn-primary" href="#contact">
+                Contact us <span aria-hidden="true">→</span>
+              </a>
+            </div>
+          </div>
+        </section>
+
+        <section className="section" id="about">
+          <div className="container split split-reverse">
+            <div className="split-copy reveal">
+              <p className="pill">Who we are</p>
+              <h2>Bringing renewable energy solutions directly to you.</h2>
               <p>
                 RenewKind Energy is built around a simple idea: people should be able to understand
                 their electricity source options and make a choice that reflects their values.
@@ -450,12 +484,10 @@ function Index() {
                 exploring renewable energy options easily accessible for homeowners and renters—with
                 clear information and attentive support.
               </p>
-              <div className="mission-box">
-                <span className="mission-icon" aria-hidden="true">
-                  ✳
-                </span>
+              <div className="mission">
+                <Icon name="target" />
                 <div>
-                  <span className="mission-label">OUR MISSION</span>
+                  <span>Our mission</span>
                   <p>
                     To move the energy grid toward a future powered by 100% clean and renewable
                     sources.
@@ -463,42 +495,69 @@ function Index() {
                 </div>
               </div>
             </div>
-          </div>
-        </section>
-
-        <section className="process-section section-pad" id="go-green-at-launch">
-          <div className="container">
-            <div className="section-heading reveal">
-              <h2>Go green at launch</h2>
+            <div className="belief-card reveal">
+              <span>Our belief</span>
+              <p>Everyone deserves a clear path to making a thoughtful energy choice.</p>
+              <Icon name="leaf" />
             </div>
-            <ol className="process-list reveal">
-              <li>Start with a conversation.</li>
-              <li>
-                Fill out the <a href="#contact">contact form</a> below.
-              </li>
-              <li>
-                Let us know your name, utility, and the best way to reach you, and our team will be
-                in touch with the next steps.
-              </li>
-            </ol>
           </div>
         </section>
 
-        <section className="contact-strip section-pad contact-section" id="contact">
+        <section className="section section-tight" id="partner">
+          <div className="container">
+            <div className="partner-card reveal">
+              <div className="partner-copy">
+                <p className="pill pill-dark">Partner with us</p>
+                <h2>Your energy. Our reach.</h2>
+                <p>
+                  Our goal is to bring renewable energy solutions to as many consumers as possible.
+                </p>
+                <p>
+                  Looking to add thousands more customers and move the grid toward a cleaner, more
+                  sustainable future?
+                </p>
+              </div>
+              <div className="partner-side">
+                <p className="partner-side-label">We’re looking for</p>
+                <ul aria-label="Partner types we are looking for">
+                  <li>
+                    <Icon name="bolt" />
+                    Licensed energy suppliers
+                  </li>
+                  <li>
+                    <Icon name="sun" />
+                    Community solar subscriber managers
+                  </li>
+                </ul>
+                <a className="btn btn-primary" href="#contact">
+                  Contact us <span aria-hidden="true">→</span>
+                </a>
+                <p className="partner-note">Our team will be in touch shortly.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section className="section band band-curve contact-section" id="contact">
           <div className="container contact-layout">
             <div className="contact-copy reveal">
-              <h2>Contact RenewKind Energy</h2>
+              <h2>Any questions?</h2>
               <p>
                 Have a question or inquiry for RenewKind Energy? Send us a message, and our team
                 will be in touch with you shortly.
               </p>
+              <ul className="contact-facts">
+                <li>
+                  <Icon name="mail" />
+                  <a href="mailto:info@renewkind.com">info@renewkind.com</a>
+                </li>
+                <li>
+                  <Icon name="pin" />
+                  Serving New York and New Jersey
+                </li>
+              </ul>
             </div>
-            <form
-              className="lead-form contact-form reveal"
-              id="lead-form"
-              noValidate
-              onSubmit={handleSubmit}
-            >
+            <form className="lead-form reveal" id="lead-form" noValidate onSubmit={handleSubmit}>
               <div className="form-trap" aria-hidden="true">
                 <label htmlFor="company-website">Leave this field empty</label>
                 <input
@@ -510,11 +569,10 @@ function Index() {
                 />
               </div>
               <div className="form-heading">
-                <span>CONTACT RENEWKIND ENERGY</span>
                 <h3>Send us an inquiry</h3>
                 <p>Fields marked with * are required.</p>
               </div>
-              <div className="form-row name-contact">
+              <div className="form-row">
                 <div className="field">
                   <label htmlFor="first-name">First name *</label>
                   <input
@@ -562,7 +620,7 @@ function Index() {
                 <textarea
                   id="message"
                   name="message"
-                  rows={3}
+                  rows={4}
                   placeholder="Write your message here…"
                 ></textarea>
               </div>
@@ -571,12 +629,12 @@ function Index() {
                 <span>I agree that RenewKind Energy may contact me about my inquiry. *</span>
               </label>
               <button
-                className="button button-dark form-submit"
+                className="btn btn-primary form-submit"
                 type="submit"
                 disabled={sending}
                 aria-busy={sending || undefined}
               >
-                Send inquiry <span aria-hidden="true">↗</span>
+                {sending ? "Sending…" : "Send inquiry"}
               </button>
               <p
                 className={`form-status${status.isError ? " is-error" : ""}`}
@@ -596,22 +654,38 @@ function Index() {
       </main>
 
       <footer className="site-footer">
-        <div className="container footer-top">
-          <a
-            className="brand brand-footer"
-            href="#top"
-            aria-label="RenewKind Energy home"
-            onClick={scrollToTop}
-          ></a>
-          <p>One step closer to a cleaner world.</p>
+        <div className="container footer-grid">
+          <div className="footer-brand">
+            <a href="#top" aria-label="RenewKind Energy home" onClick={scrollToTop}>
+              <img src="/renewkind-logo.png" alt="RenewKind Energy" />
+            </a>
+            <p>One step closer to a cleaner world.</p>
+          </div>
+          <div className="footer-col">
+            <h4>Explore</h4>
+            <a href="#clean-energy">Clean energy</a>
+            <a href="#renewable-supply">Renewable supply</a>
+            <a href="#community-solar">Community solar</a>
+            <a href="#go-green-at-launch">Go green at launch</a>
+          </div>
+          <div className="footer-col">
+            <h4>Company</h4>
+            <a href="#about">About</a>
+            <a href="#our-approach">Our approach</a>
+            <a href="#partner">Partner with us</a>
+          </div>
+          <div className="footer-col">
+            <h4>Contact us</h4>
+            <a href="mailto:info@renewkind.com">info@renewkind.com</a>
+            <span>Serving New York and New Jersey</span>
+            <a href="#contact">Send an inquiry</a>
+          </div>
         </div>
         <div className="container footer-bottom">
           <span>
             © <span suppressHydrationWarning>{new Date().getFullYear()}</span> RenewKind Energy
-            Company
+            Company. All rights reserved.
           </span>
-          <span>info@renewkind.com</span>
-          <span>Serving New York and New Jersey</span>
           <span>
             RenewKind Energy is in its pre-launch stage. Offerings, availability, and pricing are
             subject to change.
@@ -622,18 +696,55 @@ function Index() {
   );
 }
 
-function ValueCard({ title, children }: { title: string; children: ReactNode }) {
+function ValueCard({
+  icon,
+  title,
+  children,
+}: {
+  icon: IconName;
+  title: string;
+  children: ReactNode;
+}) {
   return (
     <article className="value-card reveal">
-      <span className="card-number"></span>
-      <div className="value-icon" aria-hidden="true">
-        <svg viewBox="0 0 48 48">
-          <path d="M24 5 8 12v11c0 10 7 16 16 20 9-4 16-10 16-20V12Z" />
-          <path d="m16 24 5 5 11-12" />
-        </svg>
+      <div className="value-icon">
+        <Icon name={icon} />
       </div>
       <h3>{title}</h3>
       <p>{children}</p>
     </article>
+  );
+}
+
+const ICONS = {
+  search: "M11 4a7 7 0 1 0 0 14 7 7 0 0 0 0-14Zm9 16-4-4",
+  heart: "M12 20s-7-4.4-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.6-7 10-7 10Z",
+  leaf: "M5 19c0-8 5-14 15-14 0 10-6 15-14 15M5 19c3-4 6-6 10-8",
+  sun: "M12 8a4 4 0 1 0 0 8 4 4 0 0 0 0-8Zm0-5v2m0 14v2m9-9h-2M5 12H3m15.4-6.4-1.4 1.4M7 17l-1.4 1.4m12.8 0L17 17M7 7 5.6 5.6",
+  wind: "M3 9h11a3 3 0 1 0-3-3M3 15h15a3 3 0 1 1-3 3M3 12h8",
+  water: "M12 3s6 6.5 6 11a6 6 0 0 1-12 0c0-4.5 6-11 6-11Z",
+  refresh: "M20 11a8 8 0 0 0-14.7-4M4 4v4h4M4 13a8 8 0 0 0 14.7 4M20 20v-4h-4",
+  grid: "M13 2 5 13h6l-1 9 8-11h-6l1-9Z",
+  home: "M4 11 12 4l8 7M6 9.5V20h12V9.5M10 20v-5h4v5",
+  building: "M5 21V4h10v17M15 9h4v12M3 21h18M8 8h4M8 12h4M8 16h4",
+  pin: "M12 21s7-6.1 7-12a7 7 0 0 0-14 0c0 5.9 7 12 7 12Zm0-9a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z",
+  check: "m5 12.5 4.5 4.5L19 7.5",
+  compass: "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm3.5 5.5-2 5-5 2 2-5 5-2Z",
+  chat: "M4 5h16v11H9l-5 4V5Zm4 5h8M8 13h5",
+  arrow: "M4 18 10 12l4 4 6-8M14 8h6v6",
+  form: "M6 3h12v18H6zM9 8h6M9 12h6M9 16h3",
+  target:
+    "M12 3a9 9 0 1 0 0 18 9 9 0 0 0 0-18Zm0 4a5 5 0 1 0 0 10 5 5 0 0 0 0-10Zm0 4a1 1 0 1 0 0 2 1 1 0 0 0 0-2Z",
+  bolt: "M13 2 5 13h6l-1 9 8-11h-6l1-9Z",
+  mail: "M3 6h18v12H3zM3 7l9 6 9-6",
+} as const;
+
+type IconName = keyof typeof ICONS;
+
+function Icon({ name }: { name: IconName }) {
+  return (
+    <svg className="icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false">
+      <path d={ICONS[name]} />
+    </svg>
   );
 }
