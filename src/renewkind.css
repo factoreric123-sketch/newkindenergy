@@ -316,3 +316,8 @@ h1 em{font-weight:inherit}
    Source Sans 3 has a smaller x-height than the old body fonts, so it is scaled to read at the same size. */
 body{font-size-adjust:.52}
 h1,h2{letter-spacing:-.02em!important}
+
+/* Hero label: a little larger, with a proportionally larger bullet */
+.hero .eyebrow{font-size:13px;gap:12px}
+.eyebrow-dot{width:9.5px;height:9.5px;flex-shrink:0;box-shadow:0 0 0 6px rgba(90,180,224,.13)}
+@media(max-width:760px){.hero .eyebrow{font-size:12px}}
