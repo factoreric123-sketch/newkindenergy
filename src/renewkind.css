@@ -333,3 +333,9 @@ h1,h2{letter-spacing:-.02em!important}
 /* CO2 statement: a solid spring-green panel with square corners, one weight throughout */
 .supply-section .impact-callout{margin-top:34px;padding:28px 32px;background:#bdd9a1;border:0;border-radius:2px;font-family:var(--display);font-size-adjust:none;font-weight:600;font-size:clamp(21px,1.9vw,25px)!important;line-height:1.4!important;letter-spacing:-.01em;color:#102c25;text-wrap:balance;max-width:520px}
 .supply-section .impact-footnote{margin-left:0}
+
+/* Community solar list: plain cards with a spring-green left edge and serif numbers */
+.benefit-list li{grid-template-columns:20px 1fr;gap:14px;align-items:start;padding:14px 18px;border-left:3px solid #bdd9a1;font-weight:400;font-size:17px;line-height:1.65;color:#33433b}
+.benefit-list li::before{display:block;width:auto;height:auto;border:0;border-radius:0;background:none;font-family:var(--serif);font-weight:600;font-size:21px;line-height:28px;color:#426d50}
+@media(max-width:760px){.benefit-list li{font-size:16px}}
+
