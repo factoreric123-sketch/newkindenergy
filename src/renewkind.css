@@ -316,7 +316,3 @@ h1 em{font-weight:inherit}
    Source Sans 3 has a smaller x-height than the old body fonts, so it is scaled to read at the same size. */
 body{font-size-adjust:.52}
 h1,h2{letter-spacing:-.02em!important}
-
-/* Hero headline: Fira Sans bold, with Fira Sans bold italic for "your choice" */
-.hero h1,.hero h1 em{font-family:'Fira Sans','Source Sans 3',Arial,sans-serif;font-size-adjust:none;font-weight:700}
-.hero h1{letter-spacing:-.025em!important}
