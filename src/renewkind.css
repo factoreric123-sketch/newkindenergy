@@ -355,5 +355,9 @@ h1,h2{letter-spacing:-.02em!important}
 .about-quote>span:first-child{font-size:11px;letter-spacing:1.8px}
 @media(max-width:760px){.about-quote{width:270px;height:270px;padding:34px}.about-quote p{font-size:21px;margin-top:10px}}
 
-/* Our mission: no symbol, and the label written in normal case instead of spaced-out capitals */
-.mission-label{display:block;font-size:15px;letter-spacing:0;font-weight:700}
+/* Our mission: no symbol, and the label written in normal case instead of spaced-out capitals.
+   A little roomier, with a larger label and a slightly larger sentence. */
+.mission-box{padding:30px 32px}
+.mission-label{display:block;font-size:18px;letter-spacing:0;font-weight:700}
+.mission-box p{font-size:18px;line-height:1.5;margin-top:9px}
+@media(max-width:760px){.mission-box{padding:24px 22px}}
