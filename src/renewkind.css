@@ -329,3 +329,7 @@ h1,h2{letter-spacing:-.02em!important}
   .intro-inner p{font-size:1em;letter-spacing:-.01em;white-space:nowrap}
   .intro-inner>span{font-size:.8em;line-height:1}
 }
+
+/* CO2 statement: a solid soft-lime panel with square corners, one weight throughout */
+.supply-section .impact-callout{margin-top:34px;padding:28px 32px;background:#e0eea8;border:0;border-radius:2px;font-family:var(--display);font-size-adjust:none;font-weight:600;font-size:clamp(21px,1.9vw,25px)!important;line-height:1.4!important;letter-spacing:-.01em;color:#102c25;text-wrap:balance;max-width:520px}
+.supply-section .impact-footnote{margin-left:0}
