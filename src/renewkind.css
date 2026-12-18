@@ -348,9 +348,9 @@ h1,h2{letter-spacing:-.02em!important}
 .value-card p{font-size:16px;line-height:1.65}
 @media(max-width:760px){.value-grid{gap:30px}}
 
-/* Our belief: one plain circle. No rings, drop shadow or light-blue borders. */
+/* Our belief: one plain circle with a thin light-blue outline. No outer rings or drop shadow. */
 .about-art{border:0}
 .about-circle{display:none}
-.about-quote{border:0;box-shadow:none}
+.about-quote{border:1.5px solid #8ecae6;box-shadow:none}
 .about-quote>span:first-child{font-size:11px;letter-spacing:1.8px}
 @media(max-width:760px){.about-quote{width:270px;height:270px;padding:34px}.about-quote p{font-size:21px;margin-top:10px}}
