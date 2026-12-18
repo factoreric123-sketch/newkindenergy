@@ -344,6 +344,6 @@ h1,h2{letter-spacing:-.02em!important}
 .value-card{background:none;border:0;border-top:1px solid #cfd6c7;border-radius:0;padding:22px 0 0;min-height:0}
 .value-card:hover{transform:none;box-shadow:none}
 .value-icon,.card-number{display:none}
-.value-card h3{font-size:25px;font-weight:700;color:#426d50;margin-bottom:10px}
-.value-card p{font-size:18px;line-height:1.6}
-@media(max-width:760px){.value-grid{gap:30px}.value-card h3{font-size:23px}.value-card p{font-size:17px}}
+.value-card h3{font-size:22px;font-weight:700;color:#426d50;margin-bottom:10px}
+.value-card p{font-size:16px;line-height:1.65}
+@media(max-width:760px){.value-grid{gap:30px}}
