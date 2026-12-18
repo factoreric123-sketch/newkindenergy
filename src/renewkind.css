@@ -270,7 +270,7 @@
 .supply-section .supply-copy h2{color:var(--ink-deep)}
 .hero h1{letter-spacing:-.055em}
 .hero .eyebrow{font-size:11px}
-h1 em{font-weight:400}
+h1 em{font-weight:inherit}
 .value-card h3,.form-heading h3{font-weight:800;color:var(--ink-deep);letter-spacing:-.025em}
 .value-card h3{font-size:21px;margin-bottom:12px}
 .eyebrow{font-size:12px;font-weight:800;letter-spacing:2px}
