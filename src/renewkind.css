@@ -322,10 +322,10 @@ h1,h2{letter-spacing:-.02em!important}
 .eyebrow-dot{width:9.5px;height:9.5px;flex-shrink:0;box-shadow:0 0 0 6px rgba(90,180,224,.13)}
 @media(max-width:760px){.hero .eyebrow{font-size:12px}}
 
-/* Intro strip on phones: stack the three phrases at a readable size, with the ✳ between them */
+/* Intro strip on phones: all three phrases on one line, sized to the screen width so they always fit */
 @media(max-width:560px){
-  .intro-strip{padding:22px 0}
-  .intro-inner{flex-direction:column;gap:6px}
-  .intro-inner p{font-size:19px;letter-spacing:-.2px;line-height:1.25}
-  .intro-inner>span{font-size:13px;line-height:1}
+  .intro-strip{padding:18px 0}
+  .intro-inner{flex-direction:row;flex-wrap:nowrap;gap:.5em;font-size:clamp(9px,calc((100vw - 36px) / 31.6),15px)}
+  .intro-inner p{font-size:1em;letter-spacing:-.01em;white-space:nowrap}
+  .intro-inner>span{font-size:.8em;line-height:1}
 }
