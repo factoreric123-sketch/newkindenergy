@@ -348,10 +348,10 @@ h1,h2{letter-spacing:-.02em!important}
 .value-card p{font-size:16px;line-height:1.65}
 @media(max-width:760px){.value-grid{gap:30px}}
 
-/* Our belief: one plain circle with a thin light-blue outline. No outer rings or drop shadow. */
+/* Our belief: one plain circle with a soft light-blue halo instead of a hard outline. No outer rings or drop shadow. */
 .about-art{border:0}
 .about-circle{display:none}
-.about-quote{border:1.5px solid #8ecae6;box-shadow:none}
+.about-quote{border:0;box-shadow:0 0 0 6px rgba(142,202,230,.2)}
 .about-quote>span:first-child{font-size:11px;letter-spacing:1.8px}
 @media(max-width:760px){.about-quote{width:270px;height:270px;padding:34px}.about-quote p{font-size:21px;margin-top:10px}}
 
