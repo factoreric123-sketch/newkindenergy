@@ -167,7 +167,7 @@ function Index() {
             <a href="#community-solar">Community solar</a>
             <a href="#our-approach">Our approach</a>
             <a className="nav-cta" href="#go-green-at-launch">
-              Go green at launch <span aria-hidden="true">↗</span>
+              Go green at launch
             </a>
           </nav>
         </div>
