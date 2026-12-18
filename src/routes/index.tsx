@@ -451,11 +451,8 @@ function Index() {
                 clear information and attentive support.
               </p>
               <div className="mission-box">
-                <span className="mission-icon" aria-hidden="true">
-                  ✳
-                </span>
                 <div>
-                  <span className="mission-label">OUR MISSION</span>
+                  <span className="mission-label">Our mission</span>
                   <p>
                     To move the energy grid toward a future powered by 100% clean and renewable
                     sources.
