@@ -357,7 +357,7 @@ h1,h2{letter-spacing:-.02em!important}
 
 /* Our mission: no symbol, and the label written in normal case instead of spaced-out capitals.
    Large and set apart: richer blue with the same thin light-blue outline as the Our belief circle. */
-.mission-box{padding:52px 56px;margin-top:36px;background:#d8ebf4;border:1.5px solid #8ecae6}
-.mission-label{display:block;font-size:26px;letter-spacing:0;font-weight:700}
-.mission-box p{font-size:25px;line-height:1.4;margin-top:14px}
-@media(max-width:760px){.mission-box{padding:32px 28px}.mission-label{font-size:23px}.mission-box p{font-size:22px;margin-top:12px}}
+.mission-box{padding:46px 50px;margin-top:36px;background:#d8ebf4;border:1.5px solid #8ecae6}
+.mission-label{display:block;font-size:24px;letter-spacing:0;font-weight:700}
+.mission-box p{font-size:23px;line-height:1.4;margin-top:13px}
+@media(max-width:760px){.mission-box{padding:30px 26px}.mission-label{font-size:22px}.mission-box p{font-size:21px;margin-top:12px}}
