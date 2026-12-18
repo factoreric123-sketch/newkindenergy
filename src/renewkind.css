@@ -325,7 +325,7 @@ h1,h2{letter-spacing:-.02em!important}
 /* Intro strip on phones: all three phrases on one line, sized to the screen width so they always fit */
 @media(max-width:560px){
   .intro-strip{padding:18px 0}
-  .intro-inner{flex-direction:row;flex-wrap:nowrap;gap:.5em;font-size:clamp(9px,calc((100vw - 36px) / 31.6),15px)}
+  .intro-inner{flex-direction:row;flex-wrap:nowrap;gap:.85em;font-size:clamp(8px,calc((100vw - 36px) / 35.5),14px)}
   .intro-inner p{font-size:1em;letter-spacing:-.01em;white-space:nowrap}
   .intro-inner>span{font-size:.8em;line-height:1}
 }
