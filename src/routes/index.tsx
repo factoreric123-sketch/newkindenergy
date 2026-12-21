@@ -134,6 +134,11 @@ function Index() {
       <a className="skip-link" href="#main">
         Skip to content
       </a>
+      <div className="announce-bar">
+        <p>
+          Renewable energy choice for homeowners &amp; renters — <span>launching soon</span>
+        </p>
+      </div>
       <header className="site-header" id="top">
         <div className="container nav-wrap">
           <a className="brand" href="#top" aria-label="RenewKind Energy home" onClick={scrollToTop}>
