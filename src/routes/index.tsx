@@ -178,10 +178,6 @@ function Index() {
           <div className="hero-orb orb-one" aria-hidden="true"></div>
           <div className="container hero-grid">
             <div className="hero-copy reveal">
-              <p className="eyebrow">
-                <span className="eyebrow-dot"></span> Renewable energy choice · Homeowners &amp;
-                Renters · LAUNCHING SOON
-              </p>
               <h1>
                 A cleaner energy future starts with <em>your choice</em>
               </h1>
