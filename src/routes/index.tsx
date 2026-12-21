@@ -136,7 +136,7 @@ function Index() {
       </a>
       <div className="announce-bar">
         <p>
-          Renewable energy choice for homeowners &amp; renters — <span>launching soon</span>
+          Renewable energy choice for homeowners &amp; renters, launching soon
         </p>
       </div>
       <header className="site-header" id="top">
