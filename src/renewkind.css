@@ -362,8 +362,3 @@ h1,h2{letter-spacing:-.02em!important}
 .hero-grid{min-height:0}
 @media(min-width:761px){.hero{padding-top:52px;padding-bottom:50px}}
 @media(max-width:760px){.hero{padding-top:44px}}
-
-/* Launch notice bar above the menu (computer only for now). One plain style throughout: no link, no dash, no full stop. */
-.announce-bar{background:#24493d;color:#e3ebdd;font-size:15px;line-height:1.4;text-align:center;padding:10px 20px;text-wrap:balance}
-.announce-bar p{margin:0}
-@media(max-width:760px){.announce-bar{display:none}}
