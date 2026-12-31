@@ -368,14 +368,13 @@ function Index() {
 
         <section className="section-pad community-section" id="community-solar">
           <div className="container split-grid">
-            <img
-              className="community-illustration reveal"
-              src="/community-solar-linework.webp"
-              alt="Hand-drawn solar panels in front of a barn, wind turbines and homes"
-              width={1254}
-              height={1254}
-              loading="lazy"
-            />
+            <figure className="renewable-photo community-photo reveal">
+              <img
+                src="/community-solar.png"
+                alt="A community solar farm with rows of panels in a green landscape"
+                loading="lazy"
+              />
+            </figure>
             <div className="community-copy clean-energy-copy reveal">
               <h2>Community solar</h2>
               <p>Want to go green without investing in rooftop solar panels?</p>

@@ -199,7 +199,8 @@
 .supply-photos .renewable-photo img{min-height:0;height:100%}
 .impact-callout{margin:30px 0 0;padding:24px 28px;background:#e6f0f3;border-left:4px solid var(--lime);border-radius:3px;font-family:var(--display);font-size-adjust:none;font-size:clamp(19px,2vw,24px)!important;font-weight:700;letter-spacing:-.02em;line-height:1.4!important;color:var(--ink)!important}
 .community-section{background:#eef0e5}
-.community-illustration{display:block;width:100%;min-width:0;max-width:560px;height:auto;justify-self:center}
+.community-photo{min-height:480px}
+.community-photo img{min-height:480px}
 .renewable-photo-wide{width:90%;justify-self:center}
 .renewable-photo-wide,.renewable-photo-wide img{min-height:432px}
 .clean-energy-copy .benefits-lead{margin:26px 0 12px;font-weight:700;color:var(--ink);font-size:15px}
@@ -227,7 +228,7 @@
 .supply-section .supply-photos{gap:18px}
 .supply-section .supply-photos .renewable-photo{height:342px;border-radius:14px}
 @media(max-width:950px){.split-grid{gap:48px}}
-@media(max-width:760px){.split-grid,.supply-section .split-grid{grid-template-columns:1fr;gap:32px}.supply-photos .renewable-photo,.supply-section .supply-photos .renewable-photo{height:220px}.renewable-photo-wide,.renewable-photo-wide img{min-height:270px}}
+@media(max-width:760px){.split-grid,.supply-section .split-grid{grid-template-columns:1fr;gap:32px}.supply-photos .renewable-photo,.supply-section .supply-photos .renewable-photo{height:220px}.community-photo,.community-photo img{min-height:300px}.renewable-photo-wide,.renewable-photo-wide img{min-height:270px}}
 
 /* Fossil section now text-only; clickable "contact form" link in the steps list */
 .fossil-grid-redesign{grid-template-columns:1fr}
