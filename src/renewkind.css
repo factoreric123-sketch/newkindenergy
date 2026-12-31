@@ -285,25 +285,45 @@ h1 em{font-weight:inherit}
   .about-copy>p:not(.eyebrow),.contact-copy>p:not(.eyebrow){font-size:16px}
 }
 
+.hero-meadow {
+  position: relative;
+  container-type: inline-size;
+  width: min(100%, 530px);
+  min-width: 0;
+  margin: 0 auto;
+  aspect-ratio: 1061 / 983;
+}
+
 .hero-photo {
   display: block;
   width: 100%;
-  min-width: 0;
-  height: auto;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50% 50% 1.3cqw 1.3cqw / 43.74% 43.74% 1.3cqw 1.3cqw;
+}
+
+.hero-meadow figcaption {
+  position: absolute;
+  right: 2.74%;
+  bottom: 3.26%;
+  display: flex;
+  align-items: center;
+  gap: 2.64cqw;
+  min-width: 51.74%;
+  min-height: 10.07%;
+  padding: 1cqw 3.11cqw;
+  background: var(--paper);
+  color: #1a3d34;
+  font-size: max(11px, 2.54cqw);
+  font-weight: 700;
+}
+
+.hero-meadow figcaption::before {
+  content: "";
+  width: 1.98cqw;
+  aspect-ratio: 1;
   border-radius: 50%;
-}
-
-@media (min-width: 761px) {
-  .hero-photo {
-    translate: 16px 6px;
-  }
-}
-
-@media (min-width: 951px) {
-  .hero-grid {
-    grid-template-columns: 1fr 50%;
-    column-gap: 30px;
-  }
+  background: #76a75d;
 }
 
 /* Typography: Source Serif 4 for headings, Source Sans 3 for everything else.

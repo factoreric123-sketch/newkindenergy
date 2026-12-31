@@ -175,6 +175,7 @@ function Index() {
 
       <main id="main">
         <section className="hero section-pad">
+          <div className="hero-orb orb-one" aria-hidden="true"></div>
           <div className="container hero-grid">
             <div className="hero-copy reveal">
               <h1>
@@ -201,14 +202,17 @@ function Index() {
                 </a>
               </div>
             </div>
-            <img
-              className="hero-photo reveal"
-              src="/rolling-hills.png"
-              alt="A winding road through green hills in the evening sun"
-              width={436}
-              height={436}
-              fetchPriority="high"
-            />
+            <figure className="hero-meadow reveal">
+              <img
+                className="hero-photo"
+                src="/sunlit-meadow.webp"
+                alt="A path winding through green hills toward a solitary tree in warm sunlight"
+                width={1254}
+                height={1254}
+                fetchPriority="high"
+              />
+              <figcaption>A more thoughtful energy choice</figcaption>
+            </figure>
           </div>
         </section>
 
