@@ -200,7 +200,7 @@
 .impact-callout{margin:30px 0 0;padding:24px 28px;background:#e6f0f3;border-left:4px solid var(--lime);border-radius:3px;font-family:var(--display);font-size-adjust:none;font-size:clamp(19px,2vw,24px)!important;font-weight:700;letter-spacing:-.02em;line-height:1.4!important;color:var(--ink)!important}
 .community-section{background:#eef0e5}
 .community-photo{min-height:480px}
-.community-photo img{min-height:480px;object-position:left center}
+.community-photo img{min-height:480px}
 .renewable-photo-wide{width:90%;justify-self:center}
 .renewable-photo-wide,.renewable-photo-wide img{min-height:432px}
 .clean-energy-copy .benefits-lead{margin:26px 0 12px;font-weight:700;color:var(--ink);font-size:15px}
