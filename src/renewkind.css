@@ -293,6 +293,12 @@ h1 em{font-weight:inherit}
   border-radius: 50%;
 }
 
+@media (min-width: 761px) {
+  .hero-photo {
+    translate: 16px 12px;
+  }
+}
+
 @media (min-width: 951px) {
   .hero-grid {
     grid-template-columns: 1fr 50%;
