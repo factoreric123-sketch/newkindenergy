@@ -287,16 +287,16 @@ h1 em{font-weight:inherit}
 
 .hero-photo {
   display: block;
-  width: min(80%, 436px);
+  width: 100%;
+  min-width: 0;
   height: auto;
   border-radius: 50%;
-  margin-inline-start: 1.25%;
 }
 
-@media (max-width: 760px) {
-  .hero-photo {
-    width: min(88%, 436px);
-    margin-inline: auto;
+@media (min-width: 951px) {
+  .hero-grid {
+    grid-template-columns: 1fr 50%;
+    column-gap: 30px;
   }
 }
 
