@@ -205,7 +205,7 @@ function Index() {
             <figure className="hero-meadow reveal">
               <img
                 className="hero-photo"
-                src="/sunset-meadow.webp"
+                src="/meadow-original-sky.webp"
                 alt="A path winding through green hills toward a solitary tree in warm sunlight"
                 width={1254}
                 height={1254}
