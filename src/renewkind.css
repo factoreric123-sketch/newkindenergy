@@ -285,28 +285,20 @@ h1 em{font-weight:inherit}
   .about-copy>p:not(.eyebrow),.contact-copy>p:not(.eyebrow){font-size:16px}
 }
 
-/* Hero illustration (was an inline <style> block in index.html) */
-.scene{container-type:inline-size;width:100%;max-width:530px;margin-inline:auto}
-.scene-art{position:relative;width:100%;aspect-ratio:1061/983;overflow:hidden;
-  border-radius:50% 50% 1.3cqw 1.3cqw / 43.74% 43.74% 1.3cqw 1.3cqw;
-  background:linear-gradient(150deg,#eef1e6 0%,#e9edde 45%,#e8ecdc 100%)}
-.glow,.sun{position:absolute;border-radius:50%}
-.glow{filter:blur(.4cqw)}
-.glow-2{left:40.43%;top:4.27%;width:57.3%;height:61.85%;background:#e4e5cf}
-.glow-1{left:46.46%;top:10.78%;width:45.24%;height:48.83%;background:#e5dec2}
-.sun{left:52.31%;top:17.09%;width:33.55%;height:36.22%;background:#eab77d}
-.arcs{position:absolute;inset:0;width:100%;height:100%}
-.landscape{position:absolute;left:0;bottom:0;width:100%;height:auto}
-.hill-back{fill:#b3c9a1}.hill-mid{fill:#719777}.hill-front{fill:#426e55}.path{fill:#d8d8b3}
-.tree path:nth-child(1){fill:#8c6747}
-.tree path:nth-child(n+2){fill:#244f3b}
-.tiny-leaf path:first-child{fill:#e1edb8}
-.tiny-leaf path:last-child{fill:none;stroke:#719777;stroke-width:2}
-.label{position:absolute;z-index:4;left:45.52%;top:86.67%;width:51.74%;height:10.07%;box-sizing:border-box;
-  display:flex;align-items:center;padding-left:3.11cqw;background:#fffef9;color:#1a3d34;
-  font-family:var(--sans);font-weight:700;font-size:2.54cqw}
-.label .dot{width:1.98cqw;height:1.98cqw;border-radius:50%;background:#76a75d;margin-right:2.64cqw;flex:none}
-.label .text{white-space:nowrap}
+.hero-photo {
+  display: block;
+  width: min(80%, 436px);
+  height: auto;
+  border-radius: 50%;
+  margin-inline-start: 1.25%;
+}
+
+@media (max-width: 760px) {
+  .hero-photo {
+    width: min(88%, 436px);
+    margin-inline: auto;
+  }
+}
 
 /* Typography: Source Serif 4 for headings, Source Sans 3 for everything else.
    Source Sans 3 has a smaller x-height than the old body fonts, so it is scaled to read at the same size. */

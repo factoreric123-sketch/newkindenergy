@@ -175,7 +175,6 @@ function Index() {
 
       <main id="main">
         <section className="hero section-pad">
-          <div className="hero-orb orb-one" aria-hidden="true"></div>
           <div className="container hero-grid">
             <div className="hero-copy reveal">
               <h1>
@@ -202,77 +201,14 @@ function Index() {
                 </a>
               </div>
             </div>
-            {/* RenewKind hero illustration: arch, sun glow, arches, hills, fixed tree, label */}
-            <div className="scene reveal">
-              <div className="scene-art">
-                <div className="glow glow-2"></div>
-                <div className="glow glow-1"></div>
-                <div className="sun"></div>
-
-                <svg className="arcs" viewBox="0 0 1061 983" aria-hidden="true">
-                  <circle
-                    cx="530"
-                    cy="808"
-                    r="656"
-                    fill="none"
-                    stroke="#788861"
-                    strokeOpacity=".4"
-                    strokeWidth="2"
-                  />
-                  <circle
-                    cx="530"
-                    cy="808"
-                    r="508"
-                    fill="none"
-                    stroke="#788861"
-                    strokeOpacity=".4"
-                    strokeWidth="2"
-                  />
-                </svg>
-
-                <svg
-                  className="landscape"
-                  viewBox="0 0 600 500"
-                  role="img"
-                  aria-label="Layered green hills, a winding path, and a young tree"
-                >
-                  <path
-                    className="hill hill-back"
-                    d="M0 260C82 209 132 222 211 255s139-62 225-30 111 16 164-15v290H0Z"
-                  />
-                  <path
-                    className="hill hill-mid"
-                    d="M0 319c95-47 165-10 231 12s117-72 199-53 108 33 169 4v233H0Z"
-                  />
-                  <path
-                    className="hill hill-front"
-                    d="M0 374c95-33 157-7 238 19s124-36 190-30 111 27 171 4v148H0Z"
-                  />
-                  <path
-                    className="path"
-                    d="M255 500c18-62 55-83 61-125 6-42-36-58-19-96 8-18 28-28 48-42-42 13-78 40-84 73-7 39 34 61 16 94-15 27-54 50-65 96Z"
-                  />
-                  <g className="tree" transform="translate(388 186)">
-                    <path d="M0 70 6 153h13L16 70Z" />
-                    <path d="M8-6C-12 14-20 36-12 54-6 66 4 72 8 72s14-6 20-18C36 36 28 14 8-6Z" />
-                    <path d="M8 28C-4 34-10 46-4 58 0 66 8 70 8 70s8-4 12-12C26 46 20 34 8 28Z" />
-                  </g>
-                  <g className="tiny-leaf" transform="translate(100 335)">
-                    <path d="M0 18C1 4 12-4 25 0 24 13 13 22 0 18Z" />
-                    <path d="M4 17 19 4" />
-                  </g>
-                  <g className="tiny-leaf leaf-two" transform="translate(476 322)">
-                    <path d="M0 18C1 4 12-4 25 0 24 13 13 22 0 18Z" />
-                    <path d="M4 17 19 4" />
-                  </g>
-                </svg>
-
-                <div className="label">
-                  <span className="dot"></span>
-                  <span className="text">A more thoughtful energy choice</span>
-                </div>
-              </div>
-            </div>
+            <img
+              className="hero-photo reveal"
+              src="/rolling-hills.png"
+              alt="A winding road through green hills in the evening sun"
+              width={436}
+              height={436}
+              fetchPriority="high"
+            />
           </div>
         </section>
 
