@@ -370,8 +370,8 @@ function Index() {
           <div className="container split-grid">
             <figure className="renewable-photo community-photo reveal">
               <img
-                src="/community-solar.png"
-                alt="A community solar farm with rows of panels in a green landscape"
+                src="/community-solar-golden-hour.webp"
+                alt="Illustration of rows of solar panels catching the evening light in a meadow"
                 loading="lazy"
               />
             </figure>
