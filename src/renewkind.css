@@ -295,7 +295,7 @@ h1 em{font-weight:inherit}
 
 @media (min-width: 761px) {
   .hero-photo {
-    translate: 16px 12px;
+    translate: 16px 6px;
   }
 }
 
